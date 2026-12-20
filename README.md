@@ -34,3 +34,16 @@ The script extracts features for every file in time order, detects anomalies, fi
 
 **Muzzamil Pathan** — PhD Candidate in Software Development, University of Fairfax
 🌐 [muzzamilpathan.com](https://muzzamilpathan.com) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=ctSanOMAAAAJ) · [ORCID](https://orcid.org/0009-0002-2578-6188)
+
+
+## How to Cite
+
+If you use this repository, please cite the companion paper:
+
+> Pathan, Muzzamil. “Remaining Useful Life Prediction and Anomaly Detection for Predictive Maintenance Using Machine Learning on the NASA IMS Bearing Dataset.” *International Journal of Advanced Research*, July 31, 2026.
+
+Repository: https://github.com/muzzamil-pathan/predictive-maintenance-nasa-bearings
+
+### Methods / Dataset note
+
+This repository accompanies research that uses the NASA IMS Bearing Dataset to study two related predictive-maintenance tasks: estimating remaining useful life (RUL) and detecting anomalies in bearing vibration data. The paper’s focus, as stated in its title, is the application of machine learning to these tasks on the NASA IMS bearing data. Open datasets such as this make predictive-maintenance research reproducible and accessible to researchers who do not have access to proprietary industrial data.
